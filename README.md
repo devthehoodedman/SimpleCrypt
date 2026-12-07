@@ -34,7 +34,7 @@ sudo pacman -S gpg
 In the folder where you downloaded `SimpleCrypt.sh` open a terminal and run:
 
 ```bash
-mkdir -p ~/.local/bin && cp SimpleCrypt.sh ~/.local/bin/simplecrypt && chmod +x ~/.local/bin/simplecrypt
+mkdir -p ~/.local/bin && cp SimpleCrypt.sh ~/.local/bin/simplecrypt && chmod +x ~/.local/bin/simplecrypt && grep -qxF 'export PATH="$HOME/.local/bin:$PATH"' ~/.bashrc || echo 'export PATH="$HOME/.local/bin:$PATH"' >> ~/.bashrc && source ~/.bashrc
 ```
 
 ## Usage
